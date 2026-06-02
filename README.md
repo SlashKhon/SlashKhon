@@ -1,48 +1,74 @@
-# 👋 Hi, I'm Emmanuel
+# Hi, I'm Emmanuel Deng
 
-🎓 Final-year **Bachelor of Information Technology** student  
-💻 Major: **Software Technology**  
-📍 Australia | Graduating **mid-2026**
+Final-year Bachelor of Information Technology student at Macquarie University, majoring in Software Technology. I am looking for Sydney/hybrid entry-level roles across IT support, service desk, QA/testing, junior analyst, graduate technology, and junior software development.
 
-I’m interested in **graduate and junior IT / software roles**, with a focus on:
-- Software development
-- Systems & enterprise applications
-- Backend and problem-solving focused work
+I enjoy practical technical work: troubleshooting, understanding user problems, documenting fixes, testing workflows, and building small software prototypes that make a process clearer.
 
----
+## Current Job Targets
 
-## 🧠 Technical Skills
-- **Languages:** Java, Python, JavaScript, SQL
-- **Core Concepts:** Object-Oriented Programming, Data Structures, Algorithms
-- **Systems & Tools:** Git, GitHub, REST APIs, BPMN, Distributed Systems
-- **Databases:** Relational databases, schema design
+- IT Support Officer / Service Desk Analyst / Helpdesk Analyst
+- Junior QA Tester / Software Tester / Test Analyst
+- Junior Business Analyst / Systems Analyst Assistant
+- Junior Data Analyst / Reporting Analyst
+- Graduate IT / Technology Program
+- Junior Software Developer where Java, JavaScript, SQL, or mobile prototype experience fits
 
----
+## Technical Skills
 
-## 📂 Featured Projects
-Here are a few projects that reflect my learning and practical experience:
+- Languages: Java, JavaScript, Python, SQL
+- Software fundamentals: object-oriented programming, data structures, algorithms, debugging, testing
+- Systems and analysis: REST APIs, BPMN, enterprise systems integration, relational databases, schema design
+- Tools: Git, GitHub, Excel, Figma, Expo/React Native prototyping
+- Support strengths: structured troubleshooting, user-focused communication, issue documentation, escalation mindset
 
-- **Programming Languages Project**  
-  Built a custom interpreter / DSL in Java, focusing on parsing, ASTs, and execution models.
+## Featured Projects
 
-- **Enterprise Systems Integration**  
-  Modelled and analysed enterprise workflows using BPMN and system integration principles.
+### Sigma DogCare Mobile App Prototype
 
-- **PACE Industry Project (In Progress)**  
-  Working with an industry partner to solve a real-world computing problem as part of my final-year capstone.
+Mobile app prototype built with Expo/React Native and JavaScript for a dog care service matching owners with carers.
 
-*(More projects coming as I continue building and refining my portfolio.)*
+What it shows:
+- Owner and carer user flows
+- Booking request and application flow
+- Admin review/status flow
+- Success, error, and empty-state screens
+- Mobile-first UI and basic dark mode support
+- QA thinking around expected behaviour and edge cases
 
----
+Repository: https://github.com/SlashKhon/dogcare-snack-app
 
-## 📈 What I’m Working On
-- Strengthening my software portfolio
-- Improving code quality, documentation, and testing
-- Preparing for graduate software and IT roles
+### Sigma DogCare Figma Prototype
 
----
+Interactive Figma mockups for the DogCare application, including login, registration, booking, profile, reviews, and confirmation flows.
 
-## 📫 Get in Touch
-- [LinkedIn](https://www.linkedin.com/in/emmanuel-deng-1b3146254/)
+What it shows:
+- UX planning
+- User journey mapping
+- Interface flow design
+- Communication of requirements before implementation
 
-Thanks for checking out my profile!
+Repository: https://github.com/SlashKhon/sigma-dogcare-app
+
+### Java and OOP Coursework
+
+Java coursework has built my foundation in object-oriented programming, debugging, maintainable code, and problem solving.
+
+Topics I am prepared to discuss:
+- Classes and objects
+- Encapsulation, inheritance, and polymorphism
+- Basic algorithms and data structures
+- Testing and debugging approach
+- How I organise code and explain design decisions
+
+## What I Am Working On
+
+- Strengthening my public GitHub portfolio
+- Adding QA test cases and documentation to projects
+- Preparing for technical and behavioural interviews
+- Building stronger SQL/data examples for analyst and support roles
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/emmanuel-deng-1b3146254/
+- GitHub: https://github.com/SlashKhon
+
